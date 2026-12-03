@@ -713,3 +713,15 @@ a[href^="tel"] { color: inherit !important; text-decoration: none !important; fo
 .gl-room3-note { color: #8d7b70; font-size: .82rem; letter-spacing: .06em; }
 .gl-rooms3-sub { color: #8d7b70; font-size: .85rem; letter-spacing: .2em; margin: 0 0 14px; }
 @media (max-width: 768px) { .gl-rooms3 { grid-template-columns: 1fr; } }
+
+/* 園區設施：照片卡片 */
+.gl-facgrid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+.gl-fac { margin: 0; background: #fff; border: 1px solid #e0ddd5; display: flex; flex-direction: column; }
+.gl-fac img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.gl-fac figcaption { padding: 16px 18px 18px; display: grid; gap: 4px; }
+.gl-fac strong { font-family: 'Noto Serif TC', serif; font-weight: 500; letter-spacing: .12em; color: #2c2c2c; }
+.gl-fac span { font-size: .85rem; color: #8d7b70; letter-spacing: .08em; }
+.gl-fac-text { justify-content: center; background: #eeebe4; min-height: 120px; }
+.gl-fac-text figcaption { text-align: center; }
+@media (max-width: 1024px) { .gl-facgrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .gl-facgrid { grid-template-columns: 1fr; gap: 14px; } }
